@@ -1,0 +1,4 @@
+1 - () Parenteses
+2 - ** Potenciação
+3 - * Multiplicacao, / Divisao ,  // Divisao Inteira,  % Resto da Divisao # Quem aparecer primeiro faz a conta.
+4 -  + Mais e - Menos
